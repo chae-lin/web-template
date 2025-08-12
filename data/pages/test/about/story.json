@@ -1,0 +1,29 @@
+{
+  "gameId": "test",
+  "route": { "d1": "about", "d2": "story" },
+  "meta": { "title": "Story | TEST", "desc": "World & characters" },
+  "sections": [
+    {
+      "type": "Component01",
+      "props": {
+        "title": "메인 타이틀",
+        "subtitle": "서브 타이틀(옵셔널)",
+        "slides": [
+          { "image": "/media/test/slide1.jpg", "caption": "씬1" },
+          { "image": "/media/test/slide2.jpg" }
+        ],
+        "autoplay": true
+      }
+    },
+    {
+      "type": "Component02",
+      "props": {
+        "title": "등장인물",
+        "items": [
+          { "image": "/media/test/c1.jpg", "title": "A", "text": "..." },
+          { "image": "/media/test/c2.jpg", "title": "B", "text": "..." }
+        ]
+      }
+    }
+  ]
+}

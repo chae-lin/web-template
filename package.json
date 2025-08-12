@@ -1,0 +1,23 @@
+{
+  "name": "nuxt4-multigame",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --dotenv",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "nuxt": "^4.0.3",
+    "vue": "^3.5.0",
+    "@vueuse/nuxt": "^13.6.0",
+    "@vueuse/core": "^13.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.20.0"
+  }
+}
