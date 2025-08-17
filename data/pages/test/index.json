@@ -1,0 +1,13 @@
+{
+  "gameId": "test",
+  "meta": {
+    "title": "TEST",
+    "desc": "디스크립션",
+    "layout": "default"
+  },
+  "sections": [
+    {
+      "type": "Component01"
+    }
+  ]
+}

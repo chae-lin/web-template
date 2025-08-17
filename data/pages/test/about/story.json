@@ -1,7 +1,11 @@
 {
   "gameId": "test",
   "route": { "d1": "about", "d2": "story" },
-  "meta": { "title": "Story | TEST", "desc": "World & characters" },
+  "meta": {
+    "title": "Story | TEST",
+    "desc": "World & characters",
+    "layout": "default"
+  },
   "sections": [
     {
       "type": "Component01",

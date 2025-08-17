@@ -1,0 +1,23 @@
+{
+  "gameId": "test",
+  "route": { "d1": "lnp" },
+  "meta": {
+    "title": "lnp | TEST",
+    "desc": "디스크립션",
+    "layout": "default"
+  },
+  "sections": [
+    {
+      "type": "Component01",
+      "props": {
+        "title": "메인 타이틀",
+        "subtitle": "서브 타이틀(옵셔널)",
+        "slides": [
+          { "image": "/media/test/slide1.jpg", "caption": "씬1" },
+          { "image": "/media/test/slide2.jpg" }
+        ],
+        "autoplay": true
+      }
+    }
+  ]
+}
