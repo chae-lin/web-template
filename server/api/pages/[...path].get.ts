@@ -10,6 +10,7 @@ export default defineEventHandler(async (event) => {
       : `${gameId}/${d1}/index.json`
     : `${gameId}/index.json`;
   try {
+    // test
     const filePath = join(process.cwd(), "data/pages", rel);
     return JSON.parse(await fs.readFile(filePath, "utf8"));
   } catch {

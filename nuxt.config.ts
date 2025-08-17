@@ -1,7 +1,5 @@
-import { resolve } from "node:path";
-
 export default defineNuxtConfig({
-  extends: ["./layers/core", "./layers/templates", "./layers/theme-default"],
+  extends: ["./layers/common", "./layers/templates", "./layers/theme"],
   compatibilityDate: "2024-10-01",
   modules: ["@vueuse/nuxt"],
   experimental: {
