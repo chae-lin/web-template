@@ -3,7 +3,7 @@
   "route": { "d1": "about", "d2": "story" },
   "meta": {
     "title": "Story | TEST",
-    "desc": "World & characters",
+    "description": "World & characters",
     "layout": "default"
   },
   "sections": [

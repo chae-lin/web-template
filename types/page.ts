@@ -11,7 +11,7 @@ export type PageDocument = {
   route: { d1?: string; d2?: string };
   meta?: {
     title?: string;
-    desc?: string;
+    description?: string;
     ogImage?: string;
     layout?: "default" | "promotion";
   };

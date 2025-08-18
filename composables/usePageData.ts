@@ -15,7 +15,7 @@ export const usePageData = async ({
     dedupe: "defer",
   });
   if (error.value) throw createError(error.value);
-  const page = data.value!;
+  const pageData = data.value!;
 
-  return { page, sections: page.sections ?? [] };
+  return pageData;
 };

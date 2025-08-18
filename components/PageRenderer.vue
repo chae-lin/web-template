@@ -2,12 +2,12 @@
 import { useTemplateRegistry } from "~/layers/templates/composables/useTemplateRegistry";
 import type { SectionBlock } from "~/types/page";
 
-const props = defineProps<{ page: any; sections: SectionBlock[] }>();
+const props = defineProps<{ sections: SectionBlock[] }>();
 const registry = useTemplateRegistry();
 </script>
 
 <template>
-  <section v-for="(block, i) in sections" :key="block.key ?? i">
+  <section v-for="(block, i) in props.sections" :key="block.key ?? i">
     <component :is="registry[block.type]?.component" v-bind="block.props" />
   </section>
 </template>
